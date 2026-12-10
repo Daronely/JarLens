@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jarlens"
+version = "1.0.0"
+description = "Read any GitHub repository in one command - metadata, tree and every text file as one Markdown or JSON report."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Amirali Ghoddousi" }]
+keywords = ["github", "cli", "api", "markdown", "code-review", "agent-tools"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3 :: Only",
+]
+
+[project.scripts]
+jarlens = "jarlens:main_cli"
+
+[tool.setuptools]
+py-modules = ["jarlens"]
